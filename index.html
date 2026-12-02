@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>DataSafe Solutions | Protección de datos</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css"></head>
+<body><header><a class="logo" href="#">DATA<span>SAFE</span> SOLUTIONS</a><nav><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav></header><main><section class="hero"><small>TECNOLOGÍA PARA TU EMPRESA</small><h1>Tu información segura.<br>Tu negocio siempre activo.</h1><p>Soluciones de almacenamiento, respaldo y recuperación de información para pequeñas empresas.</p><a class="cta" href="#contacto">Solicitar cotización</a></section><section id="servicios"><h2>Nuestras soluciones</h2><div class="cards"><article><span class="symbol">▤</span><h3>Almacenamiento</h3><p>Gestiona tus archivos de forma centralizada.</p></article><article><span class="symbol">☁</span><h3>Backup de datos</h3><p>Respalda la información importante de tu negocio.</p></article><article><span class="symbol">↻</span><h3>Recuperación</h3><p>Evalúa alternativas para recuperar información y reducir interrupciones.</p></article></div></section><section id="contacto"><h2>¿Cómo podemos ayudarte?</h2><p>Abre el asistente virtual en la esquina inferior derecha para consultar nuestros servicios, solicitar una cotización o pedir atención de un asesor.</p><p id="chat-status" role="status" hidden></p></section></main><footer>© 2026 DataSafe Solutions · Proyecto demostrativo</footer>
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/f17145cc-88cc-43c6-9059-3a9ca0362ee8/config")
+    .then((res) => { if (!res.ok) throw new Error('Configuración no disponible'); return res.json(); })
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "f17145cc-88cc-43c6-9059-3a9ca0362ee8" })
+    ).catch(() => { const status = document.getElementById('chat-status'); status.hidden = false; status.textContent = 'No se pudo cargar el asistente. Comprueba tu conexión y recarga la página.'; });
+</script></body></html>
